@@ -1,0 +1,44 @@
+# Qt Artifacts
+Makefile
+Makefile.Debug
+Makefile.Release
+object_script.*
+moc_*.cpp
+moc_*.h
+qrc_*.cpp
+ui_*.h
+*.pro.user
+*.pro.user.*
+*.bak
+
+# C++ Build Artifacts
+*.o
+*.obj
+*.exe
+*.pdb
+*.ilk
+*.exp
+*.lib
+*.dll
+*.so
+*.dylib
+*.a
+
+# Build directories
+build/
+debug/
+release/
+*.app/
+
+# IDE specific
+.vs/
+.vscode/
+.idea/
+*.swp
+*~
+*.log
+
+# Project specific
+*.bin
+# (Don't ignore actual calibration files if they are part of repo, 
+# but usually it's better to keep bin data out of version control)
